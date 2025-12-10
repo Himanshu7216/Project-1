@@ -11,17 +11,16 @@ const ContextProvider = (props) => {
   const [loading, setLoading] = useState(false);
   const [resultData, setResultData] = useState("");
   const [isDarkMode, setIsDarkMode] = useState(false); // Add dark mode state
-  
+
   const delayPara = (index, nextWord) => {
     setTimeout(function () {
       setResultData((prev) => prev + nextWord);
     }, 75 * index);
   };
-const newChat=()=>{
-  setLoading(false)
-  setShowResult(false)
-}
-
+  const newChat = () => {
+    setLoading(false);
+    setShowResult(false);
+  };
 
   const onSent = async (prompt) => {
     setResultData("");
@@ -54,7 +53,7 @@ const newChat=()=>{
     setInput,
     newChat,
     isDarkMode,
-    setIsDarkMode
+    setIsDarkMode,
   };
 
   return (
